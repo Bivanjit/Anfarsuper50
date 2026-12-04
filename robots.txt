@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anfarsuper50.pages.dev/sitemap.xml
